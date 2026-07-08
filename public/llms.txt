@@ -1,0 +1,26 @@
+# Harsh Bhuteja
+
+AI-Integrated Full Stack Developer based in West Delhi, India.
+
+## Summary
+Full-stack developer specializing in the MERN stack combined with generative AI:
+LangChain, RAG, FAISS, Groq API, and Hugging Face embeddings.
+
+## Links
+- GitHub: https://github.com/cr-harsh
+- LinkedIn: https://www.linkedin.com/in/harsh-bhuteja-063371249/
+- Email: harshbhuteja56@gmail.com
+- Machine-readable profile: /api/profile
+- Resume: /resume.pdf
+
+## Projects
+- AI Resume Analyzer — MERN + Python + LangChain + Groq resume scoring platform.
+  https://github.com/cr-harsh/ai-resume-analyzer2
+- AI Interview Assistant — LLM-driven mock interview platform with adaptive scoring.
+  https://github.com/cr-harsh/ai-interview-coach | https://ai-interview-coach-one-roan.vercel.app
+- AI Knowledge Hub — RAG document chat assistant (MERN + FastAPI + FAISS).
+  https://github.com/cr-harsh/AiKnowledgeHub | https://ai-knowledge-hub-eight.vercel.app
+
+## Education
+B.Tech in Artificial Intelligence & Data Science, Dr. Akhilesh Das Gupta Institute
+of Professional Studies (ADGIPS), 2023–2027, CGPA 8.1/10.

@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-ink-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ink text-ink2-text font-body;
+    background-image: radial-gradient(
+        circle at 15% 0%,
+        rgba(125, 211, 192, 0.06),
+        transparent 40%
+      ),
+      radial-gradient(circle at 85% 20%, rgba(201, 169, 233, 0.05), transparent 45%);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgba(125, 211, 192, 0.25);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #7dd3c0;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0e11;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #232a33;
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2f3844;
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-10;
+  }
+
+  .eyebrow {
+    @apply font-mono text-xs tracking-[0.25em] text-seafoam uppercase;
+  }
+
+  .bg-grid-fade {
+    background-image: linear-gradient(
+        to right,
+        rgba(23, 28, 35, 0.7) 1px,
+        transparent 1px
+      ),
+      linear-gradient(to bottom, rgba(23, 28, 35, 0.7) 1px, transparent 1px);
+    background-size: 48px 48px;
+    -webkit-mask-image: radial-gradient(ellipse 60% 50% at 50% 0%, #000 40%, transparent 100%);
+    mask-image: radial-gradient(ellipse 60% 50% at 50% 0%, #000 40%, transparent 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
