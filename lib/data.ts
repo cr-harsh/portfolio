@@ -72,6 +72,7 @@ export const projects: Project[] = [
     ],
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Python", "LangChain", "Groq"],
     github: "https://github.com/cr-harsh/ai-resume-analyzer2",
+    live : "https://ai-resume-analyzer2-seven.vercel.app" ,
     image: "/projects/ai-resume-analyzer.png",
     status: "Shipped",
   },
